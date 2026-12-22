@@ -276,8 +276,8 @@ Open-source work that shows how I think about quality, platforms and AI. Each on
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=TheByteCodeHQ&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheByteCodeHQ&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
+<img height="190" src="assets/github-stats.svg" alt="GitHub stats" />
+<img height="190" src="assets/top-languages.svg" alt="Top languages" />
 
 </div>
 
