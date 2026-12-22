@@ -6,7 +6,7 @@
 <text x="426" y="70" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#a9b1d6" text-anchor="end">27</text>
 <circle cx="32" cy="93" r="4" fill="#38bdae"/>
 <text x="46" y="98" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#a9b1d6">Total stars earned</text>
-<text x="426" y="98" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#a9b1d6" text-anchor="end">23</text>
+<text x="426" y="98" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#a9b1d6" text-anchor="end">27</text>
 <circle cx="32" cy="121" r="4" fill="#38bdae"/>
 <text x="46" y="126" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#a9b1d6">Total forks</text>
 <text x="426" y="126" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#a9b1d6" text-anchor="end">0</text>
@@ -15,5 +15,5 @@
 <text x="426" y="154" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#a9b1d6" text-anchor="end">0</text>
 <circle cx="32" cy="177" r="4" fill="#38bdae"/>
 <text x="46" y="182" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#a9b1d6">Commits (public)</text>
-<text x="426" y="182" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#a9b1d6" text-anchor="end">78</text>
+<text x="426" y="182" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#a9b1d6" text-anchor="end">80</text>
 </svg>
