@@ -272,17 +272,6 @@ Open-source work that shows how I think about quality, platforms and AI. Each on
 
 ---
 
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img height="190" src="assets/github-stats.svg" alt="GitHub stats" />
-<img height="190" src="assets/top-languages.svg" alt="Top languages" />
-
-</div>
-
----
-
 ## 🤝 Let's Connect
 
 I'm happy to talk about **engineering leadership, quality strategy, automation platforms and cloud-native delivery**, and always open to collaborating on open-source work and AI-powered engineering tools.
